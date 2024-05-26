@@ -3,8 +3,6 @@ Bruno Lobo:
 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas.
 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
-Carlos:
-//A editar //
 3. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial. 
 
 Según lo estipulado por la Ley Provincial 7649 del Consejo Profesional Cs. Informáticas de la Provincia de Córdoba la pena por no realizar la matriculación, según el artículo 6, es una de dinero que va de diez (10) a quinientas (500) veces el valor del derecho de inscripción a la matricula. 
