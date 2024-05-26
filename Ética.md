@@ -60,6 +60,7 @@ Fede:
 3. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino. 
 
 La ley de derecho a la propiedad intelectual en su artículo 4 estipula que son titulares de propiedad intelectual las personas físicas o jurídicas cuyos dependientes contratados para elaborar un programa de computación hubiesen producido un programa de computación en el desempeño de sus funciones laborales, salvo estipulación en contrario. Luego, en su artículo 71, especifica que serán susceptibles de pena según el artículo 172 del código penal quienes de cualquier manera defraudasen quienes de cualquier manera y en cualquier forma defraudasen los derechos de propiedad intelectual que se estipulan en la ley. 
+
 4. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 
 En el caso de que una base de datos sea adulterada sin autorización, la ley 25.326 de Protección de datos personales tiene aplicación en todo el territorio nacional. En dicha norma se estipula que le corresponde una pena de un mes a dos años de prisión a quien a sabiendas e ilegítimamente, violando sistemas de confidencialidad y de seguridad de datos, acceda de cualquier forma a una base de datos. 
