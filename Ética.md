@@ -47,25 +47,22 @@ Los cuatro integrantes del grupo serán socios cooperativos con igualdad de dere
 
 **Cláusulas sobre Accionar ante un Conflito y Penalizaciones**
 
-1. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial. 
+**1. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
 
 Según lo estipulado por la Ley Provincial 7649 del Consejo Profesional Cs. Informáticas de la Provincia de Córdoba la pena por no realizar la matriculación, según el artículo 6, es una de dinero que va de diez (10) a quinientas (500) veces el valor del derecho de inscripción a la matricula. 
 
-2. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
+**2. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.**
 
 Según el Art. 9° de la Ley 25036 de Propiedad Intelectual nadie tiene derecho a publicar, sin permiso de los autores o de sus derechohabientes, una producción científica, literaria, artística o musical que se haya anotado o copiado durante su lectura, ejecución o exposición públicas o privadas. Además el Art. 12 rige a la propiedad intelectual según las disposiciones del derecho común, bajo las condiciones y limitaciones establecidas en la presente Ley.
 
-Fede: 
-
-3. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino. 
+**3. Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.**
 
 La ley de derecho a la propiedad intelectual en su artículo 4 estipula que son titulares de propiedad intelectual las personas físicas o jurídicas cuyos dependientes contratados para elaborar un programa de computación hubiesen producido un programa de computación en el desempeño de sus funciones laborales, salvo estipulación en contrario. Luego, en su artículo 71, especifica que serán susceptibles de pena según el artículo 172 del código penal quienes de cualquier manera defraudasen quienes de cualquier manera y en cualquier forma defraudasen los derechos de propiedad intelectual que se estipulan en la ley. 
 
-4. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
+**4. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.**
 
 En el caso de que una base de datos sea adulterada sin autorización, la ley 25.326 de Protección de datos personales tiene aplicación en todo el territorio nacional. En dicha norma se estipula que le corresponde una pena de un mes a dos años de prisión a quien a sabiendas e ilegítimamente, violando sistemas de confidencialidad y de seguridad de datos, acceda de cualquier forma a una base de datos. 
 
-Marián:
+**5. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
 
-5. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
-6. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
+**6. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
