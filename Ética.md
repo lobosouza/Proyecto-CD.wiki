@@ -65,4 +65,14 @@ En el caso de que una base de datos sea adulterada sin autorización, la ley 25.
 
 **5. Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.**
 
+Si los programadores por negligencia incurrieren en sustraer, alterar, ocultar, destruir o inutilizar registros o documentos confiados a la custodia de un funcionario público u otra persona en interés del servicio público, serán reprimidos con una multa económica.
+
 **6. Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.**
+
+Si el cliente decide reemplazar el sistema por otro proveedor, se actuará de manera ética, profesional y colaborativa, tanto ante el cliente como ante los colegas.
+Se ofrecerá apoyo durante la transición, respaldando al cliente en el proceso.
+Se organizará y proveerá toda la documentación despectiva al funcionamiento y especificidades del sistema actual.
+Se colaborará con los colegas para garantizar la transición de manera fluida, y se compartirán conocimientos relevantes respectivos al sistema.
+Se respetará la confidencialidad en la información del sistema, protegiendo la privacidad y propiedad intelectual.
+Se mantendrá una actitud profesional y objetiva frente al otro proveedor.
+Se ofrecerá asistencia posterior si el cliente así lo requiriese, manteniendo una buena relación laboral a futuro.
