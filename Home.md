@@ -1,4 +1,4 @@
-En esta wiki se detalla lo siguiente:
+En esta wiki se encuentra las especificaciones éticas del grupo y se detalla lo siguiente:
 1. Conformación del grupo como instrumento legal
 2. Cláusulas del contrato entre los integrantes
 3. Cláusulas sobre el Accionar ante un Conflito y Penalizaciones
