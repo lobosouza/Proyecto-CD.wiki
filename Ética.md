@@ -91,21 +91,21 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 
 **Cláusulas de replicación del código**
 
-1. Derechos de autor: El software está protegido por derechos de autor, lo que significa que los titulares de los derechos tienen el derecho exclusivo de reproducir, distribuir y modificar el programa. Si alguien replica el código sin autorización, estaría infringiendo estos derechos y podría ser sujeto a acciones legales.
+**1. Derechos de autor:** El software está protegido por derechos de autor, lo que significa que los titulares de los derechos tienen el derecho exclusivo de reproducir, distribuir y modificar el programa. Si alguien replica el código sin autorización, estaría infringiendo estos derechos y podría ser sujeto a acciones legales.
 
-2. Registro de la obra: Registrar el software en el Registro Nacional de la Propiedad Intelectual proporciona una prueba fehaciente de la autoría y titularidad de la obra, lo que facilita la defensa de los derechos en caso de disputas legales por replicación no autorizada.
+**2. Registro de la obra:** Registrar el software en el Registro Nacional de la Propiedad Intelectual proporciona una prueba fehaciente de la autoría y titularidad de la obra, lo que facilita la defensa de los derechos en caso de disputas legales por replicación no autorizada.
 
-3. Licencias de uso: Se debe establecer licencias de uso claras y detalladas para el software para controlar su replicación y uso indebido. Las licencias especifican las condiciones de uso, distribución y modificación del programa, así como las restricciones para evitar la replicación no autorizada.
+**3. Licencias de uso:** Se debe establecer licencias de uso claras y detalladas para el software para controlar su replicación y uso indebido. Las licencias especifican las condiciones de uso, distribución y modificación del programa, así como las restricciones para evitar la replicación no autorizada.
 
-4. Acciones legales: En caso de que se detecte la replicación no autorizada del software, el titular de los derechos puede emprender acciones legales como demandas por infracción de derechos de autor o por violación de contratos de licencia.
+**4. Acciones legales:** En caso de que se detecte la replicación no autorizada del software, el titular de los derechos puede emprender acciones legales como demandas por infracción de derechos de autor o por violación de contratos de licencia.
 
-5. Reutilización del código para fines personales a nivel internacional: En caso de replicación del cógido a nivel internacional la empresa puede recurrir al Convenio de Budapest, acuerdo internacional sobre delitos informáticos, que proporciona un marco para la investigación y recolección de pruebas, así como para la cooperación internacional en la detección de delitos y sanciones.
+**5. Reutilización del código para fines personales a nivel internacional:** En caso de replicación del cógido a nivel internacional la empresa puede recurrir al Convenio de Budapest, acuerdo internacional sobre delitos informáticos, que proporciona un marco para la investigación y recolección de pruebas, así como para la cooperación internacional en la detección de delitos y sanciones.
 
 **Cláusulas de Protección de Datos Personales**
 
-1. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, la empresa estaría respaldada por la ley de Protección de datos (Ley 25.326) y por el Convenio de Budapest, también conocido como Convenio N° 185 del Consejo de Europa sobre la Ciberdelincuencia. En caso de que los datos de la base de datos sean adulterados de manera externa a nivel internacional, la empresa podría ampararse en este convenio para buscar la cooperación internacional en la lucha contra la ciberdelincuencia y la penalización de los responsables de dichos actos.
+**1.** Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, la empresa estaría respaldada por la ley de Protección de datos (Ley 25.326) y por el Convenio de Budapest, también conocido como Convenio N° 185 del Consejo de Europa sobre la Ciberdelincuencia. En caso de que los datos de la base de datos sean adulterados de manera externa a nivel internacional, la empresa podría ampararse en este convenio para buscar la cooperación internacional en la lucha contra la ciberdelincuencia y la penalización de los responsables de dichos actos.
 
-2. Según la Ley de Protección de Datos Personales en Argentina (Ley 25.326), la implementación de seguridad de los datos personales debe cumplir con ciertas medidas técnicas y organizativas necesarias para garantizar la seguridad y confidencialidad de la información.
+**2.** Según la Ley de Protección de Datos Personales en Argentina (Ley 25.326), la implementación de seguridad de los datos personales debe cumplir con ciertas medidas técnicas y organizativas necesarias para garantizar la seguridad y confidencialidad de la información.
 
     - Adoptar medidas para evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
     - Asegurar que los archivos, registros o bancos de datos cumplan con condiciones técnicas de integridad y seguridad.
@@ -115,12 +115,12 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 
 **Medidas para garantizar la Protección de Datos Personales:**
 
-    1. Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
-    2. Detectar posibles desviaciones de la información. 
-    3. Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
-    4. Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad. 
-    5. Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
-    6. En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
+    **1.** Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
+    **2.** Detectar posibles desviaciones de la información. 
+    **3.** Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
+    **4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad. 
+    **5.** Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
+    **6.** En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
 
 **Denuncias por parte de un usuario por divulgación de sus datos personales**
 
