@@ -107,20 +107,20 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 
 **2.** Según la Ley de Protección de Datos Personales en Argentina (Ley 25.326), la implementación de seguridad de los datos personales debe cumplir con ciertas medidas técnicas y organizativas necesarias para garantizar la seguridad y confidencialidad de la información.
 
-    - Adoptar medidas para evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
-    - Asegurar que los archivos, registros o bancos de datos cumplan con condiciones técnicas de integridad y seguridad.
-    - Limitar el tratamiento de datos personales con fines de defensa nacional o seguridad pública a aquellos casos y categorías de datos estrictamente necesarios.
-    - Cancelar los datos personales registrados con fines policiales cuando no sean necesarios para las averiguaciones.
-    - Utilizar técnicas de disociación de datos cuando no sea posible mantener el anonimato de la información.
+- Adoptar medidas para evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
+- Asegurar que los archivos, registros o bancos de datos cumplan con condiciones técnicas de integridad y seguridad.
+- Limitar el tratamiento de datos personales con fines de defensa nacional o seguridad pública a aquellos casos y categorías de datos estrictamente necesarios.
+- Cancelar los datos personales registrados con fines policiales cuando no sean necesarios para las averiguaciones.
+- Utilizar técnicas de disociación de datos cuando no sea posible mantener el anonimato de la información.
 
 **Medidas para garantizar la Protección de Datos Personales:**
 
-    **1.** Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
-    **2.** Detectar posibles desviaciones de la información. 
-    **3.** Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
-    **4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad. 
-    **5.** Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
-    **6.** En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
+**1.** Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
+**2.** Detectar posibles desviaciones de la información. 
+**3.** Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
+**4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad. 
+**5.** Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
+**6.** En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
 
 **Denuncias por parte de un usuario por divulgación de sus datos personales**
 
