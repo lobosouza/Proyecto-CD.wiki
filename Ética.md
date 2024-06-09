@@ -79,6 +79,8 @@ Se ofrecerá asistencia posterior si el cliente así lo requiriese, manteniendo 
 
 ### Requerimientos Legales del Código y Base de Datos
 
+**Registro del Software**
+
 El programa deberá ser registrado ante el Registro Nacional de software siguiendo los pasos detallados a continuación:
 
 **1. Depósito de la obra:** Los titulares de los derechos deben presentar la obra junto con los ejemplares o copias respectivas en el Registro Nacional de la Propiedad Intelectual.
