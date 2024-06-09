@@ -118,7 +118,7 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 **1.** Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
 **2.** Detectar posibles desviaciones de la información. 
 **3.** Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
-**4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad. 
+**4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad.
 **5.** Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
 **6.** En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
 
