@@ -45,7 +45,7 @@ Los cuatro integrantes del grupo serán socios cooperativos con igualdad de dere
 9. **Confidencialidad**:
     - Los socios se comprometen a mantener la confidencialidad de toda información sensible y estratégica de la cooperativa, así como de sus clientes.
 
-**Cláusulas sobre Accionar ante un Conflito y Penalizaciones**
+### **Cláusulas sobre Accionar ante un Conflito y Penalizaciones**
 
 **1. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial.**
 
