@@ -89,7 +89,7 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 6. Inscripción definitiva: Si no se presentan oposiciones o estas son resueltas a favor de los autores, el Registro inscribirá la obra y otorgará a los autores el título de propiedad definitivo si así lo solicita.
 
 
-*Cláusulas de replicación del código*
+**Cláusulas de replicación del código**
 
 1. Derechos de autor: El software está protegido por derechos de autor, lo que significa que los titulares de los derechos tienen el derecho exclusivo de reproducir, distribuir y modificar el programa. Si alguien replica el código sin autorización, estaría infringiendo estos derechos y podría ser sujeto a acciones legales.
 
@@ -101,7 +101,7 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 
 5. Reutilización del código para fines personales a nivel internacional: En caso de replicación del cógido a nivel internacional la empresa puede recurrir al Convenio de Budapest, acuerdo internacional sobre delitos informáticos, que proporciona un marco para la investigación y recolección de pruebas, así como para la cooperación internacional en la detección de delitos y sanciones.
 
-*Cláusulas de Protección de Datos Personales*
+**Cláusulas de Protección de Datos Personales**
 
 1. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, la empresa estaría respaldada por la ley de Protección de datos (Ley 25.326) y por el Convenio de Budapest, también conocido como Convenio N° 185 del Consejo de Europa sobre la Ciberdelincuencia. En caso de que los datos de la base de datos sean adulterados de manera externa a nivel internacional, la empresa podría ampararse en este convenio para buscar la cooperación internacional en la lucha contra la ciberdelincuencia y la penalización de los responsables de dichos actos.
 
@@ -113,7 +113,7 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
     - Cancelar los datos personales registrados con fines policiales cuando no sean necesarios para las averiguaciones.
     - Utilizar técnicas de disociación de datos cuando no sea posible mantener el anonimato de la información.
 
-*Se deben adoptar las siguiente medidas para garantizar la Protección de Datos Personales:*
+**Medidas para garantizar la Protección de Datos Personales:**
 
     1. Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
     2. Detectar posibles desviaciones de la información. 
@@ -122,6 +122,6 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
     5. Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
     6. En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
 
-*Denuncias por parte de un usuario por divulgación de sus datos personales*
+**Denuncias por parte de un usuario por divulgación de sus datos personales**
 
 Si un usuario denuncia a la empresa por divulgación de sus datos personales, puede recurrir a la Ley 25.326 de Protección de Datos Personales en Argentina, la cual establece los principios generales relacionados con la protección de datos, el consentimiento necesario para su tratamiento, la calidad de los datos recolectados, la seguridad y confidencialidad de la información, así como los derechos de los titulares de los datos. Para respaldar jurídicamente la denuncia, el usuario puede presentar pruebas como correos electrónicos, mensajes, contratos u otros documentos que demuestren la divulgación indebida de sus datos personales por parte de la empresa. Además, puede solicitar al juez el bloqueo provisional del archivo en cuestión mientras se resuelve el caso, y el cumplimiento de las sanciones administrativas correspondientes por violación a la ley. 
