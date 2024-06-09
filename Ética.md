@@ -82,10 +82,15 @@ Se ofrecerá asistencia posterior si el cliente así lo requiriese, manteniendo 
 El programa deberá ser registrado ante el Registro Nacional de software siguiendo los pasos detallados a continuación:
 
 **1. Depósito de la obra:** Los titulares de los derechos deben presentar la obra junto con los ejemplares o copias respectivas en el Registro Nacional de la Propiedad Intelectual.
+
 **2. Recibo provisorio:** Al presentar la obra, se emitirá un recibo provisorio con los datos necesarios para identificarla y hacer constar su inscripción.
+
 **3. Publicación en el Boletín Oficial:** El Registro Nacional de la Propiedad Intelectual publicará diariamente en el Boletín Oficial la lista de las obras presentadas a inscripción, con información detallada sobre título, autor, editor y otros datos relevantes.
+
 **4. Plazo de un mes:** Tras la publicación, se abre un plazo de un mes para que terceros puedan presentar oposiciones a la inscripción de la obra.
+
 **5. Resolución de oposiciones:** En caso de que se presente alguna oposición, se levantará un acta de exposición y se dará traslado al interesado por cinco días. El Director del Registro Nacional de la Propiedad Intelectual resolverá el caso en un plazo de diez días.
+
 **6. Inscripción definitiva:** Si no se presentan oposiciones o estas son resueltas a favor de los autores, el Registro inscribirá la obra y otorgará a los autores el título de propiedad definitivo si así lo solicita.
 
 
@@ -116,10 +121,15 @@ El programa deberá ser registrado ante el Registro Nacional de software siguien
 **Medidas para garantizar la Protección de Datos Personales:**
 
 **1.** Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
+
 **2.** Detectar posibles desviaciones de la información. 
+
 **3.** Se prohíbe registrar datos en archivos que no cumplan con las condiciones técnicas de integridad y seguridad. 
+
 **4.** Respetar los principios de calidad de los datos, asegurando que sean ciertos, adecuados, pertinentes y no excesivos en relación a su finalidad.
+
 **5.** Informar de manera clara y accesible a los titulares de los datos sobre el tratamiento de su información. 
+
 **6.** En caso de incumplimiento de la ley, se establecen sanciones administrativas y acciones de protección de datos para garantizar la seguridad y privacidad de la información personal.
 
 **Denuncias por parte de un usuario por divulgación de sus datos personales**
