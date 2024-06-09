@@ -76,3 +76,5 @@ Se colaborará con los colegas para garantizar la transición de manera fluida, 
 Se respetará la confidencialidad en la información del sistema, protegiendo la privacidad y propiedad intelectual.
 Se mantendrá una actitud profesional y objetiva frente al otro proveedor.
 Se ofrecerá asistencia posterior si el cliente así lo requiriese, manteniendo una buena relación laboral a futuro.
+
+### Requerimientos Legales del Código y Base de Datos
